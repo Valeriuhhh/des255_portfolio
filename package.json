@@ -1,0 +1,23 @@
+{
+  "name": "des255_portfolio-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Valeriuhhh/des255_portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Valeriuhhh/des255_portfolio/issues"
+  },
+  "homepage": "https://github.com/Valeriuhhh/des255_portfolio#readme"
+}

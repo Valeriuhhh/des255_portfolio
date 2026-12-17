@@ -98,7 +98,7 @@ input, select, textarea {
 	}
 
 	body {
-		background: #312450;
+		background: #000;
 	}
 
 		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
@@ -115,11 +115,21 @@ input, select, textarea {
 /* Type */
 
 	body, input, select, textarea {
-		color: rgba(255, 255, 255, 0.55);
+		color: #c9d8de;
+		text-shadow:
+		0px 0px 10px rgb(103, 110, 202),
+		0px 0px 20px rgb(103, 110, 202),
+		0px 0px 30px rgb(103, 110, 202),
+		0px 0px 40px rgb(103, 110, 202),
+		0px 0px 50px rgb(103, 110, 202),
+		0px 0px 60px rgb(103, 110, 202),
+		0px 0px 70px rgb(103, 110, 202);
+		
 		font-family: Arial, Helvetica, sans-serif;
 		font-size: 16.5pt;
 		font-weight: normal;
 		line-height: 1.75;
+		text-align: center;
 	}
 
 		@media screen and (max-width: 1680px) {
@@ -175,7 +185,7 @@ input, select, textarea {
 	}
 
 	h1, h2, h3, h4, h5, h6 {
-		color: #ffffff;
+		color: #56cfd1;
 		font-weight: bold;
 		line-height: 1.5;
 		margin: 0 0 0.5em 0;
@@ -282,7 +292,7 @@ input, select, textarea {
 	}
 
 	code {
-		background: rgba(255, 255, 255, 0.05);
+		background: rgba(150, 41, 41, 0.05);
 		border-radius: 0.25em;
 		border: solid 1px rgba(255, 255, 255, 0.15);
 		font-family: "Courier New", monospace;
@@ -1915,7 +1925,7 @@ input, select, textarea {
 		button.primary,
 		.button.primary {
 			background-color: #ffffff;
-			color: #312450 !important;
+			color: #7b68a6 !important;
 		}
 
 			input[type="submit"].primary:after,
@@ -2444,7 +2454,7 @@ input, select, textarea {
 		input[type="radio"]:checked + label:before {
 			background: #ffffff;
 			border-color: #ffffff;
-			color: #b74e91;
+			color: #00ff3c;
 			content: '\f00c';
 		}
 
@@ -2525,7 +2535,7 @@ input, select, textarea {
 			display: block;
 			background: #ffffff;
 			border-radius: 100%;
-			color: #312450;
+			color: #000;
 			text-align: center;
 			line-height: 2.5em;
 			margin: 0 0 1.3em 0;
@@ -2536,27 +2546,27 @@ input, select, textarea {
 			}
 
 				.wrapper.style1 .icon.major:before {
-					color: #5e42a6;
+					color: #ad97e5;
 				}
 
 				.wrapper.style1-alt .icon.major:before {
-					color: #493382;
+					color: hsl(258, 51%, 75%);
 				}
 
 				.wrapper.style2 .icon.major:before {
-					color: #5052b5;
+					color: #a6a7ea;
 				}
 
 				.wrapper.style2-alt .icon.major:before {
-					color: #3e4094;
+					color: #b6b7f6;
 				}
 
 				.wrapper.style3 .icon.major:before {
-					color: #b74e91;
+					color: #eaa5d1;
 				}
 
 				.wrapper.style3-alt .icon.major:before {
-					color: #953d75;
+					color: #da95c1;
 				}
 
 /* Image */
@@ -3048,7 +3058,7 @@ input, select, textarea {
 			-ms-justify-content: center;
 			justify-content: center;
 			width: 50em;
-			-ms-flex: 1;
+			
 		}
 
 			.spotlights > section > .content > .inner {
@@ -3236,31 +3246,33 @@ input, select, textarea {
 			}
 
 		.wrapper.alt {
-			background-color: #261c3e;
+			background-color: #000
+			;
 		}
 
 		.wrapper.style1 {
-			background-color: #5e42a6;
+			background-color: #0000
+			;
 		}
 
 		.wrapper.style1-alt {
-			background-color: #493382;
+			background-color: #000;
 		}
 
 		.wrapper.style2 {
-			background-color: #5052b5;
+			background-color: #000;
 		}
 
 		.wrapper.style2-alt {
-			background-color: #3e4094;
+			background-color: #000;
 		}
 
 		.wrapper.style3 {
-			background-color: #b74e91;
+			background-color: #000;
 		}
 
 		.wrapper.style3-alt {
-			background-color: #953d75;
+			background-color: #000;
 		}
 
 		.wrapper.fullscreen {
@@ -3370,7 +3382,7 @@ input, select, textarea {
 		display: -webkit-flex;
 		display: -ms-flex;
 		display: flex;
-		background-color: #5e42a6;
+		background-color: #000;
 		cursor: default;
 		padding: 1.75em 2em;
 	}
@@ -3524,7 +3536,7 @@ input, select, textarea {
 
 	#sidebar {
 		padding: 2.5em 2.5em 0.5em 2.5em ;
-		background: #312450;
+		background: #000000;
 		cursor: default;
 		height: 100vh;
 		left: 0;
@@ -3761,11 +3773,11 @@ input, select, textarea {
 			}
 
 			#sidebar nav a:before {
-				background: #3c2c62;
+				background: #000;
 			}
 
 			#sidebar nav a:after {
-				background-image: -moz-linear-gradient(to right, #5e42a6, #b74e91);
+				background-image: -moz-linear-gradient(to right, #000, #b74e91);
 				background-image: -webkit-linear-gradient(to right, #5e42a6, #b74e91);
 				background-image: -ms-linear-gradient(to right, #5e42a6, #b74e91);
 				background-image: linear-gradient(to right, #5e42a6, #b74e91);
@@ -3906,4 +3918,110 @@ input, select, textarea {
 				background-attachment: scroll;
 			}
 
+		}
+
+/* ==========================================================
+   MY CHANGES: centered + responsive text boxes and buttons
+   (These come last on purpose, so they win over the
+   template's rules above.)
+   ========================================================== */
+
+	/* 1. Text boxes: never wider than 40em, centered, and they
+	      shrink to fit small screens because width is 100%. */
+	input[type="text"],
+	input[type="password"],
+	input[type="email"],
+	input[type="tel"],
+	select,
+	textarea {
+		width: 100%;
+		max-width: 40em;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	/* 2. Whole forms: same width limit, centered on the page. */
+	form {
+		max-width: 40em;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	/* 3. Rows of buttons: centered instead of left-aligned. */
+	ul.actions {
+		justify-content: center;
+		flex-wrap: wrap;
+		margin-left: 0;
+	}
+
+		ul.actions li:first-child {
+			padding-left: 0;
+		}
+
+	/* 4. Buttons: can never be wider than the screen. */
+	input[type="submit"],
+	input[type="reset"],
+	input[type="button"],
+	button,
+	.button {
+		max-width: 100%;
+	}
+
+	/* 6. Intro section: center its content box on the page
+	      (it was stuck to the left side). */
+	#intro > .inner {
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	/* 7. "Intro" section (id="one", the spotlight layout):
+	      its text box is 50em wide and was pinned to the left.
+	      This centers it in the row. */
+	.spotlights > section {
+		justify-content: center;
+	}
+
+		/* 5. Phones: smaller side padding so button text fits */
+		@media screen and (max-width: 480px) {
+
+			input[type="submit"],
+			input[type="reset"],
+			input[type="button"],
+			button,
+			.button {
+				padding: 0 1.5em;
+				white-space: normal;
+				height: auto;
+				min-height: calc(4.75em + 2px);
+				line-height: 1.5;
+				padding-top: 1.6em;
+				padding-bottom: 1.6em;
+			}
+	
+		}
+	
+		/* 8. Paragraphs: every line the same length */
+		p {
+			text-align: justify;
+			text-align-last: center;
+			hyphens: auto;
+		}
+	
+		/* 9. Clickable boxes in Iterations */
+		.features section .box-link {
+			position: absolute;
+			top: 0;
+			right: 0;
+			bottom: 0;
+			left: 0;
+			border: 0;
+			z-index: 1;
+		}
+	
+		.features section {
+			transition: background-color 0.2s ease;
+		}
+	
+		.features section:hover {
+			background-color: rgba(255, 255, 255, 0.08);
 		}
